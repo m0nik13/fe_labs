@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="Бурдак Анатолій, ІС-43, КПІ, JavaScript, DOM, лабораторна робота 4">
+    <meta name="description" content="Лабораторна робота №4 з основ FE-технологій. Робота з DOM та подіями в JavaScript.">
+    <title>Бурдак А.М., ІС-43, ЛР №4, Варіант 137</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Бурдак Анатолій Михайлович</h2>
+    <p>Дата та місце народження: 13 лютого 2007 року, м. Київ.</p>
+    <p>Освіта: Середня загальноосвітня школа (впишіть свою школу); НТУУ «КПІ ім. Ігоря Сікорського», ФІОТ, група ІС-43.</p>
+
+    <h3>Хобі:</h3>
+    <ul>
+        <li>Комп'ютерні ігри (стратегії та автосимулятори)</li>
+        <li>Автомобілі та їх обслуговування</li>
+        <li>Програмування та веб-розробка</li>
+        <li id="el-8" class="clickable">Перегляд аніме</li>
+    </ul>
+
+    <h3 class="el-9 clickable">Улюблені фільми / серіали:</h3>
+    <ol>
+        <li>«Твоя квітнева брехня» (2014)</li>
+        <li>«Бліч» (2004)</li>
+        <li>«Інтерстеллар» (2014)</li>
+    </ol>
+
+    <h3>Улюблене місто:</h3>
+    <p>
+        Київ — столиця та найбільше місто України, розташоване в середній течії Дніпра. 
+        Місто поєднує багатовікову історію, унікальну архітектуру (Софійський собор, Золоті ворота, Андріївський узвіз) 
+        та сучасний ритм великого мегаполісу з великою кількістю парків і затишних панорамних локацій.
+    </p>
+
+    <div id="image-container">
+        <a href="https://kyivcity.gov.ua/" target="_blank" rel="noopener noreferrer">
+            <img id="city-img" src="kyiv.jpg" alt="Панорама міста Київ" width="600">
+        </a>
+    </div>
+
+    <div class="controls">
+        <button id="btn-add" type="button">Додати</button>
+        <button id="btn-zoom-in" type="button">Збільшити</button>
+        <button id="btn-zoom-out" type="button">Зменшити</button>
+        <button id="btn-delete" type="button">Видалити</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

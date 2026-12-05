@@ -1,0 +1,46 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    padding: 20px;
+}
+
+.clickable {
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+/* Кольори для 8-го елемента (getElementById) */
+.active-first {
+    background-color: #1e3a8a;
+    color: #facc15;
+}
+
+/* Кольори для 9-го елемента (querySelector) */
+.active-second {
+    background-color: #14532d;
+    color: #ffffff;
+}
+
+#image-container {
+    margin: 15px 0;
+}
+
+#image-container img {
+    display: block;
+    margin-bottom: 10px;
+    max-width: 100%;
+    height: auto;
+}
+
+.controls {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.controls button {
+    padding: 8px 16px;
+    font-size: 14px;
+    cursor: pointer;
+}
