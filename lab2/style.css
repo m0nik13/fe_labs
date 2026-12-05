@@ -1,0 +1,107 @@
+.figures-wrapper {
+    display: flex;
+    gap: 60px;
+    align-items: flex-start;
+    font-family: Arial, sans-serif;
+}
+
+/* Спільна основа корпусу годинника */
+.clock {
+    width: 200px;
+    height: 200px;
+    background-color: #f2f2f2;
+    border: 2px solid #000000;
+    border-radius: 30px;
+    box-sizing: border-box;
+}
+
+.dot {
+    width: 22px;
+    height: 22px;
+    background-color: #ff0000;
+    border: 1.5px solid #000000;
+    border-radius: 50%;
+    box-sizing: border-box;
+}
+
+.hand-vertical {
+    width: 7px;
+    height: 105px;
+    background-color: #000000;
+}
+
+.hand-horizontal {
+    width: 85px;
+    height: 7px;
+    background-color: #000000;
+}
+
+/* =========================================
+   1. РЕАЛІЗАЦІЯ ЗА ДОПОМОГОЮ POSITION
+   ========================================= */
+.clock-pos {
+    position: relative;
+}
+
+.clock-pos .dot,
+.clock-pos .hand-vertical,
+.clock-pos .hand-horizontal {
+    position: absolute;
+}
+
+.clock-pos .dot-top {
+    top: 10px;
+    left: 87px;
+}
+
+.clock-pos .dot-right {
+    top: 87px;
+    right: 10px;
+}
+
+.clock-pos .dot-bottom {
+    bottom: 10px;
+    left: 87px;
+}
+
+.clock-pos .dot-left {
+    top: 87px;
+    left: 10px;
+}
+
+.clock-pos .hand-vertical {
+    top: 22px;
+    left: 95px;
+}
+
+.clock-pos .hand-horizontal {
+    top: 95px;
+    left: 80px;
+}
+
+/* =========================================
+   2. РЕАЛІЗАЦІЯ ЗА ДОПОМОГОЮ TRANSFORM
+   ========================================= */
+.clock-trans .dot-top {
+    transform: translate(87px, 10px);
+}
+
+.clock-trans .dot-right {
+    transform: translate(164px, 65px);
+}
+
+.clock-trans .dot-bottom {
+    transform: translate(87px, 120px);
+}
+
+.clock-trans .dot-left {
+    transform: translate(10px, 21px);
+}
+
+.clock-trans .hand-vertical {
+    transform: translate(95px, -66px);
+}
+
+.clock-trans .hand-horizontal {
+    transform: translate(80px, -98px);
+}

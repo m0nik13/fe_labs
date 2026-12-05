@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бурдак А.М., ІС-43, ЛР №2, Варіант 137</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        table {
+            border-collapse: collapse;
+            table-layout: fixed;
+            width: 600px;
+            margin-bottom: 40px;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        td {
+            border: 1px solid #000;
+            height: 40px;
+            padding: 8px;
+        }
+
+        /* 1-й рядок: фон #378f8f, текст #ffffff */
+        .row-1 {
+            background-color: #378f8f;
+            color: #ffffff;
+        }
+
+        /* 2-й рядок: фон #f5f537, текст #000000 */
+        .row-2 {
+            background-color: #f5f537;
+            color: #000000;
+        }
+
+        /* При наведенні кольори змінюються на протилежні */
+        .row-1:hover {
+            background-color: #f5f537;
+            color: #000000;
+        }
+
+        .row-2:hover {
+            background-color: #378f8f;
+            color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+    <h2>Завдання 1. Таблиця (Варіант 7)</h2>
+    <table>
+        <tr class="row-1">
+            <td colspan="2" rowspan="2">Бурдак</td>
+            <td>Анатолій</td>
+            <td>Михайлович</td>
+        </tr>
+        <tr class="row-2">
+            <td>ІС-43</td>
+            <td>ЛР-2, Варіант 137</td>
+        </tr>
+        <tr>
+            <td colspan="2"></td>
+            <td></td>
+            <td rowspan="2"></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+    </table>
+
+    <h2>Завдання 2. Зображення засобами CSS (Варіант 7)</h2>
+    <div class="figures-wrapper">
+        <div>
+            <h3>1. За допомогою position</h3>
+            <div class="clock clock-pos">
+                <div class="dot dot-top"></div>
+                <div class="dot dot-right"></div>
+                <div class="dot dot-bottom"></div>
+                <div class="dot dot-left"></div>
+                <div class="hand-vertical"></div>
+                <div class="hand-horizontal"></div>
+            </div>
+        </div>
+
+        <div>
+            <h3>2. За допомогою transform</h3>
+            <div class="clock clock-trans">
+                <div class="dot dot-top"></div>
+                <div class="dot dot-right"></div>
+                <div class="dot dot-bottom"></div>
+                <div class="dot dot-left"></div>
+                <div class="hand-vertical"></div>
+                <div class="hand-horizontal"></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
