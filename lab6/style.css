@@ -1,0 +1,98 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #2f353b;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+.top-bar {
+    background-color: #828282;
+    padding: 20px;
+    text-align: center;
+}
+
+#download-btn {
+    background-color: #3a4046;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 26px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#download-btn:hover {
+    background-color: #23272b;
+}
+
+#download-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.status {
+    margin-top: 12px;
+    font-size: 26px;
+    font-weight: 500;
+    color: #1f1f1f;
+    min-height: 32px;
+}
+
+.status.error {
+    color: #7f1d1d;
+    font-size: 18px;
+}
+
+.users-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    width: 100%;
+}
+
+.user-card {
+    background-color: #363c42;
+    border-right: 1px solid #4a5159;
+    display: flex;
+    flex-direction: column;
+}
+
+.user-card:last-child {
+    border-right: none;
+}
+
+.user-card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    display: block;
+}
+
+.user-info {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.user-info p {
+    overflow-wrap: anywhere;
+}
+
+.user-info strong {
+    color: #d1d5db;
+}
+
+@media (max-width: 960px) {
+    .users-grid {
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+}
