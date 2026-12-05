@@ -1,0 +1,107 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.container {
+    width: 80%;
+    max-width: 1000px;
+    margin: 0 auto 50px auto;
+}
+
+.block {
+    font-size: 28px;
+    font-weight: bold;
+    color: #1f2d3d;
+    text-align: center;
+}
+
+/* Кольори блоків за макетом Варіанта 7 */
+.header-block {
+    background-color: #69a3df;
+    height: 100px;
+}
+
+.main-left {
+    background-color: #b5e07d;
+    height: 400px;
+}
+
+.main-right {
+    background-color: #8ea963;
+    height: 400px;
+}
+
+.footer-block {
+    background-color: #f8b6e6;
+    height: 180px;
+}
+
+/* =========================================
+   ЗАВДАННЯ 1: FLOAT (ширина у відсотках)
+   ========================================= */
+.float-layout .header-block {
+    width: 100%;
+    line-height: 100px;
+}
+
+.float-layout .main-left {
+    float: left;
+    width: 75%;
+    line-height: 400px;
+}
+
+.float-layout .main-right {
+    float: right;
+    width: 25%;
+    line-height: 400px;
+}
+
+.float-layout .footer-block {
+    clear: both;
+    width: 100%;
+    line-height: 180px;
+}
+
+/* =========================================
+   ЗАВДАННЯ 2: FLEX
+   ========================================= */
+.flex-layout {
+    display: flex;
+    flex-direction: column;
+}
+
+.flex-layout .block {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.flex-layout .header-block,
+.flex-layout .footer-block {
+    width: 100%;
+}
+
+.flex-layout .flex-middle {
+    display: flex;
+    width: 100%;
+}
+
+.flex-layout .main-left {
+    width: 75%;
+}
+
+.flex-layout .main-right {
+    width: 25%;
+}
